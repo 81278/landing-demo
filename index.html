@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Landkit Landing Page</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+        header h2{
+            color: blue;
+            margin: 0;
+        }
+        nav ul{
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li{
+            margin-left: 20px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: black;
+        }
+        .btn-buy{
+            background-color: blue;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        .main{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 40px;
+        }
+        .main-text{
+            max-width: 50%;
+        }
+        .main-text h1{
+            font-size: 40px;
+        }
+        .main-text span{
+            color: blue;
+        }
+        .main-text p{
+            font-size: 18px;
+            color: gray;
+        }
+        .buttons{
+            margin-top: 20px;
+        }
+        .btn{
+            padding: 10px 15px;
+            margin-right: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        .btn-blue{
+            background: blue;
+            color: white;
+        }
+        .btn-grey{
+            background: lightgray;
+            color: black;
+        }
+        .main-img{
+            text-align: center;
+            width: 40%;
+            background-color: aliceblue;
+            padding: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Landkit</h2>
+        <nav>
+            <ul>
+                <li><a href="#">Landings</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Documentation</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="btn-buy">Buy now</a>
+    </header>
+
+    <!-- Main Section -->
+    <div class="main">
+        <div class="main-text">
+            <h1>Welcome to <span>Landkit</span>.<br>Develop anything.</h1>
+            <p>
+                Build a beautiful, modern website with flexible <br>
+                Bootstrap components built from scratch.
+            </p>
+            <div class="buttons">
+                <a href="#" class="btn btn-blue">View all pages →</a>
+                <a href="#" class="btn btn-grey">Documentation</a>
+            </div>
+        </div>
+
+        <div class="main-img">
+            <p>[ Illustration Image Placeholder ]</p>
+        </div>
+    </div>
+
+</body>
+</html>
